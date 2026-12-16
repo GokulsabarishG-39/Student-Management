@@ -1,0 +1,48 @@
+{
+  "students": [
+    {
+      "id": 2,
+      "name": "roshan kumar vv",
+      "age": 20,
+      "courses": [
+        "java"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Ramesh",
+      "age": 20,
+      "courses": []
+    },
+    {
+      "id": 4,
+      "name": "Gokul",
+      "age": 19,
+      "courses": []
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Python",
+      "students": []
+    },
+    {
+      "id": 2,
+      "name": "java",
+      "students": [
+        2
+      ]
+    },
+    {
+      "id": 3,
+      "name": "english",
+      "students": []
+    },
+    {
+      "id": 4,
+      "name": "Java",
+      "students": []
+    }
+  ]
+}
